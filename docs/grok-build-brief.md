@@ -18,6 +18,8 @@ Australia only. General information, not personal financial, tax or legal advice
 
 **[VERIFY]** Host naming differs across sources: the README says intended host https://tax.koa.au; Woods 053 lists tax.kow.au (Pages `koa`) and t.kow.au (Worker `koa`); Woods 073 says the description names tax.vilo.au. Also, koa is a **public** repository.
 
+**[VERIFY] Repo visibility (housekeeping, 24 December 2026):** `v2-prog/koa` is the only **public** repo in the 14-repo per-repo brief set (the other 13 are private); Doug to confirm whether this is intentional (for example because koa is a public-facing tool) or whether it should be made private for consistency. No visibility change has been made. See Woods `iterations/079/2026-12-24-grok-build-housekeeping/README.md`.
+
 ## 2. Guardrails
 
 - **Australia only.** Scope, examples, rules and sources are Australian (Australian states and territories where relevant).
